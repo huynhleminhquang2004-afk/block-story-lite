@@ -1,0 +1,37 @@
+{
+ "title": "Five More Minutes",
+ "voices": {
+  "N": [
+   "am_puck",
+   1.12
+  ]
+ },
+ "gap": 0.16,
+ "tail": 0.9,
+ "lines": [
+  {
+   "text": "In this world, saying five more minutes costs you twenty years."
+  },
+  {
+   "text": "Milo is eight, and his alarm just rang."
+  },
+  {
+   "text": "Five more minutes."
+  },
+  {
+   "text": "His mom knocked. Five more minutes."
+  },
+  {
+   "text": "The school bus honked. Five more minutes."
+  },
+  {
+   "text": "Milo got to class with a beard, a bad back, and a math test."
+  },
+  {
+   "text": "Then the teacher said, pencils down."
+  },
+  {
+   "text": "And the whole class yelled, five more minutes!"
+  }
+ ]
+}
