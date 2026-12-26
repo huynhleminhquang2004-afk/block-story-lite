@@ -1,0 +1,3 @@
+# spoken words = how the caption writes them (srt.py). Longest phrases win.
+three whole feet = 3 whole feet
+seven feet = 7 feet
